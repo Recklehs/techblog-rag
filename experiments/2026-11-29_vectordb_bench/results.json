@@ -1,0 +1,99 @@
+{
+  "chunks": "s256o0_nohdr",
+  "emb_file": "emb_qwen8b_s256o0_nohdr_nanfix.npy",
+  "n_vectors": 91382,
+  "dim": 1024,
+  "queries": 80,
+  "repeats": 5,
+  "exact": {
+    "ndcg10_low": 0.7960717460902463,
+    "ndcg10_high": 0.8099851755270897
+  },
+  "pgvector_default": {
+    "load_seconds": 3.0296173095703125,
+    "index_seconds": 10.017253160476685,
+    "ann_recall_at10": 0.9925,
+    "latency_ms_p50": 0.8202079916372895,
+    "latency_ms_p95": 1.0404625558294354,
+    "ndcg10_low": 0.7938877269671272,
+    "ndcg10_high": 0.8059608263888312,
+    "filter_recall_at10": 0.38625,
+    "filter_latency_ms_p50": 0.7981875096447766,
+    "filter_latency_ms_p95": 1.0583326453343034,
+    "cap_ok": true,
+    "cap_latency_ms_p50": 1.0199579992331564,
+    "cap_latency_ms_p95": 1.2832936889026314,
+    "cap_ndcg10_low": 0.688387832141941,
+    "sizes": {
+      "total_bytes": 1386176512,
+      "table_bytes": 128974848,
+      "hnsw_index_bytes": 748388352
+    },
+    "docker_mem": "1.136GiB / 7.749GiB"
+  },
+  "pgvector_tuned": {
+    "index_seconds": 26.010348081588745,
+    "ann_recall_at10": 1.0,
+    "latency_ms_p50": 3.391832986380905,
+    "latency_ms_p95": 4.554820514749736,
+    "ndcg10_low": 0.7960717460902463,
+    "ndcg10_high": 0.8099851755270897,
+    "filter_recall_at10": 0.7637499999999999,
+    "filter_latency_ms_p50": 3.9680630434304476,
+    "filter_latency_ms_p95": 5.781377083621918,
+    "cap_ok": true,
+    "cap_latency_ms_p50": 4.954854433890432,
+    "cap_latency_ms_p95": 6.216439907439053,
+    "cap_ndcg10_low": 0.7001761063127956,
+    "sizes": {
+      "total_bytes": 1386192896,
+      "table_bytes": 128974848,
+      "hnsw_index_bytes": 748388352
+    },
+    "docker_mem": "1.152GiB / 7.749GiB"
+  },
+  "qdrant_default": {
+    "load_seconds": 18.214932203292847,
+    "index_seconds": 2.039386034011841,
+    "ann_recall_at10": 1.0,
+    "latency_ms_p50": 2.6337915332987905,
+    "latency_ms_p95": 3.4389005973935105,
+    "ndcg10_low": 0.7960717460902463,
+    "ndcg10_high": 0.8099851755270897,
+    "filter_recall_at10": 0.99375,
+    "filter_latency_ms_p50": 2.4790004827082157,
+    "filter_latency_ms_p95": 2.8879916586447507,
+    "cap_ok": true,
+    "cap_latency_ms_p50": 5.518478981684893,
+    "cap_latency_ms_p95": 7.192898239009081,
+    "cap_ndcg10_low": 0.7004411929302913,
+    "sizes": {
+      "storage_bytes": 1322019193,
+      "points": 91382,
+      "indexed_vectors": 87286
+    },
+    "docker_mem": "1.73GiB / 7.749GiB"
+  },
+  "qdrant_tuned": {
+    "load_seconds": 27.87551522254944,
+    "index_seconds": 0.0026149749755859375,
+    "ann_recall_at10": 1.0,
+    "latency_ms_p50": 3.2709790393710136,
+    "latency_ms_p95": 4.194054455729201,
+    "ndcg10_low": 0.7960717460902463,
+    "ndcg10_high": 0.8099851755270897,
+    "filter_recall_at10": 1.0,
+    "filter_latency_ms_p50": 2.9477079515345395,
+    "filter_latency_ms_p95": 3.6440563446376473,
+    "cap_ok": true,
+    "cap_latency_ms_p50": 6.889666547067463,
+    "cap_latency_ms_p95": 8.54510897770524,
+    "cap_ndcg10_low": 0.7001761063127956,
+    "sizes": {
+      "storage_bytes": 752325279,
+      "points": 91382,
+      "indexed_vectors": 86528
+    },
+    "docker_mem": "1.201GiB / 7.749GiB"
+  }
+}

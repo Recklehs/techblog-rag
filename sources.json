@@ -1,0 +1,207 @@
+[
+  {
+    "company": "kakao",
+    "lang": "ko",
+    "feed": "https://tech.kakao.com/feed/",
+    "sitemap": "https://tech.kakao.com/sitemap.xml",
+    "include": "^https://tech\\.kakao\\.com/posts/\\d+$",
+    "api": "https://tech.kakao.com/api/v1/posts/{id}"
+  },
+  {
+    "company": "naver_d2",
+    "lang": "ko",
+    "feed": "https://d2.naver.com/d2.atom",
+    "pages": {
+      "template": "https://d2.naver.com/helloworld?page={n}",
+      "range": [
+        0,
+        27
+      ]
+    },
+    "link_regex": "^https://d2\\.naver\\.com/helloworld/\\d+$"
+  },
+  {
+    "company": "toss",
+    "lang": "ko",
+    "feed": "https://toss.tech/rss.xml",
+    "note": "2026-11-29b: 분류별 목록 페이지 ?page=N (backfill.py). 사이트맵 없음."
+  },
+  {
+    "company": "woowahan",
+    "lang": "ko",
+    "feed": "https://techblog.woowahan.com/feed/",
+    "sitemap": "https://techblog.woowahan.com/post-sitemap.xml",
+    "include": "^https://techblog\\.woowahan\\.com/\\d+/$"
+  },
+  {
+    "company": "daangn",
+    "lang": "ko",
+    "feed": "https://medium.com/feed/daangn",
+    "note": "2026-11-29b: careers.daangn.com/blog (채용·문화 글 위주, tags careers_blog). medium 403."
+  },
+  {
+    "company": "line",
+    "lang": "ko",
+    "feed": "https://techblog.lycorp.co.jp/ko/feed/index.xml",
+    "sitemap": "https://techblog.lycorp.co.jp/sitemap-index.xml",
+    "include": "^https://techblog\\.lycorp\\.co\\.jp/ko/(?!page/|tag/|[a-z]{2}/tag/)[^/]+$"
+  },
+  {
+    "company": "kakaopay",
+    "lang": "ko",
+    "feed": "https://tech.kakaopay.com/rss",
+    "sitemap": "https://tech.kakaopay.com/sitemap-index.xml",
+    "include": "^https://tech\\.kakaopay\\.com/post/[^/]+/?$"
+  },
+  {
+    "company": "coupang",
+    "lang": "ko",
+    "feed": "https://medium.com/feed/coupang-engineering",
+    "note": "2026-11-29b: medium 403, 공식 미러 없음. 수집 안 함."
+  },
+  {
+    "company": "socar",
+    "lang": "ko",
+    "sitemap": "https://tech.socar.kr/sitemap.xml",
+    "include": "^https://tech\\.socar\\.kr/[a-z]+/\\d{4}/\\d{2}/\\d{2}/[^/]+$"
+  },
+  {
+    "company": "kurly",
+    "lang": "ko",
+    "feed": "https://helloworld.kurly.com/rss.xml"
+  },
+  {
+    "company": "banksalad",
+    "lang": "ko",
+    "feed": "https://blog.banksalad.com/rss.xml",
+    "sitemap": "https://blog.banksalad.com/sitemaps/sitemap-index.xml",
+    "include": "^https://blog\\.banksalad\\.com/(tech|pnc)/(?!page/)[^/]+/$"
+  },
+  {
+    "company": "netflix",
+    "lang": "en",
+    "feed": "https://netflixtechblog.com/feed",
+    "sitemap": "https://netflixtechblog.com/sitemap/sitemap.xml",
+    "include": "^https://netflixtechblog\\.com/[^/]+-[0-9a-f]{8,12}$",
+    "note": "Medium 커스텀 도메인. 글 페이지 403(우회하지 않음). RSS 최근 글만 수집됨. 2026-11-29 재확인."
+  },
+  {
+    "company": "uber",
+    "lang": "en",
+    "feed": "https://www.uber.com/blog/engineering/rss/",
+    "disabled": true,
+    "note": "2026-11-29: collect.py 로는 수집하지 않는다(엔지니어링 외 글이 섞임). backfill.py 가 us_en 사이트맵의 /us/en/blog/<slug>/ 글 중 페이지 categoryIds 의 slug 가 engineering 또는 engineering/* 인 글만 수집. requests 기본 Accept */* 는 406 이라 Accept: text/html 사용.",
+    "sitemap": "https://www.uber.com/sitemap.xml"
+  },
+  {
+    "company": "airbnb",
+    "lang": "en",
+    "feed": "https://medium.com/feed/airbnb-engineering",
+    "note": "2026-11-29b: airbnb.tech 공개 WordPress REST API (backfill.py). medium 403."
+  },
+  {
+    "company": "meta",
+    "lang": "en",
+    "feed": "https://engineering.fb.com/feed/",
+    "sitemap": "https://engineering.fb.com/sitemap_index.xml",
+    "include": "^https://engineering\\.fb\\.com/\\d{4}/\\d{2}/\\d{2}/[^/]+/[^/]+/$"
+  },
+  {
+    "company": "stripe",
+    "lang": "en",
+    "feed": "https://stripe.com/blog/feed.rss",
+    "sitemap": "https://stripe.com/sitemap/sitemap.xml",
+    "include": "^https://stripe\\.com/blog/[^/]+$",
+    "note": "stripe.com/blog 에는 엔지니어링 글 외에 제품/비즈니스 글도 섞여 있음"
+  },
+  {
+    "company": "discord",
+    "lang": "en",
+    "feed": "https://discord.com/blog/rss.xml",
+    "pages": {
+      "template": "https://discord.com/blog",
+      "range": [
+        0,
+        0
+      ]
+    },
+    "link_regex": "^https://discord\\.com/blog/(?!rss)[a-z0-9-]+$"
+  },
+  {
+    "company": "slack",
+    "lang": "en",
+    "feed": "https://slack.engineering/feed/",
+    "wp_api": "https://slack.engineering/wp-json/wp/v2/posts"
+  },
+  {
+    "company": "dropbox",
+    "lang": "en",
+    "feed": "https://dropbox.tech/feed",
+    "sitemap": "https://dropbox.tech/sitemap.xml",
+    "include": "^https://dropbox\\.tech/(?!authors/|configurations/)[a-z-]+/[^/]+$",
+    "note": "AWS WAF 챌린지(202) 이력. 2026-11-29 backfill.py 로 3초 간격 재시도, 차단 응답 시 즉시 중단."
+  },
+  {
+    "company": "pinterest",
+    "lang": "en",
+    "feed": "https://medium.com/feed/pinterest-engineering",
+    "note": "2026-11-29b: medium 403, 채용 사이트도 403. 수집 안 함."
+  },
+  {
+    "company": "spotify",
+    "lang": "en",
+    "feed": "https://engineering.atspotify.com/feed/",
+    "pages": {
+      "template": "https://engineering.atspotify.com/{n}/",
+      "range": [
+        2013,
+        2026
+      ]
+    },
+    "link_regex": "^https://engineering\\.atspotify\\.com/\\d{4}/\\d{1,2}/[^/]+$"
+  },
+  {
+    "company": "cloudflare",
+    "lang": "en",
+    "feed": "https://blog.cloudflare.com/rss/",
+    "sitemap": "https://blog.cloudflare.com/sitemap.xml",
+    "include": "^https://blog\\.cloudflare\\.com/(?!author/|tag/|[a-z]{2}-[a-z]{2}/)[^/]+/?$"
+  },
+  {
+    "company": "github",
+    "lang": "en",
+    "feed": "https://github.blog/engineering/feed/",
+    "sitemap": "https://github.blog/sitemap_index.xml",
+    "include": "^https://github\\.blog/engineering/[a-z-]+/[^/]+/$"
+  },
+  {
+    "company": "shopify",
+    "lang": "en",
+    "feed": "https://shopify.engineering/blog.atom",
+    "sitemap": "https://shopify.engineering/sitemap.xml",
+    "include": "^https://shopify\\.engineering/(?!authors/|topics/)[^/]+$"
+  },
+  {
+    "company": "lyft",
+    "lang": "en",
+    "feed": "https://eng.lyft.com/feed",
+    "sitemap": "https://eng.lyft.com/sitemap/sitemap.xml",
+    "include": "^https://eng\\.lyft\\.com/[^/]+-[0-9a-f]{8,12}$"
+  },
+  {
+    "company": "planetscale",
+    "lang": "en",
+    "feed": "https://planetscale.com/blog/feed.atom",
+    "sitemap": "https://planetscale.com/blog/sitemap.xml",
+    "include": "^https://planetscale\\.com/blog/[^/]+/?$",
+    "note": "2026-11-29 추가 (US). robots.txt 전체 허용."
+  },
+  {
+    "company": "kakaobank",
+    "lang": "ko",
+    "feed": "https://tech.kakaobank.com/index.xml",
+    "sitemap": "https://tech.kakaobank.com/sitemap.xml",
+    "include": "/posts/[^/]+/$",
+    "note": "2026-11-29b 추가 (KR). 사이트맵 주소가 상대 경로라 backfill.py 로 수집."
+  }
+]

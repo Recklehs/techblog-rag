@@ -1,0 +1,34 @@
+{
+  "tag": "v3s",
+  "n_pairs": 77,
+  "exact_agreement": 0.6753,
+  "cohen_kappa": 0.4503,
+  "quadratic_weighted_kappa": 0.605,
+  "confusion_rows_claude_cols_gpt": [
+    [
+      27,
+      20,
+      0
+    ],
+    [
+      0,
+      22,
+      5
+    ],
+    [
+      0,
+      0,
+      3
+    ]
+  ],
+  "claude_grade_counts": [
+    47,
+    27,
+    3
+  ],
+  "gpt_grade_counts": [
+    27,
+    42,
+    8
+  ]
+}

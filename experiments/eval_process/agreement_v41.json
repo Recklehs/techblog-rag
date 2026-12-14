@@ -1,0 +1,34 @@
+{
+  "tag": "v41",
+  "n_pairs": 1437,
+  "exact_agreement": 0.7418,
+  "cohen_kappa": 0.2596,
+  "quadratic_weighted_kappa": 0.4072,
+  "confusion_rows_claude_cols_gpt": [
+    [
+      992,
+      293,
+      24
+    ],
+    [
+      2,
+      66,
+      52
+    ],
+    [
+      0,
+      0,
+      8
+    ]
+  ],
+  "claude_grade_counts": [
+    1309,
+    120,
+    8
+  ],
+  "gpt_grade_counts": [
+    994,
+    359,
+    84
+  ]
+}

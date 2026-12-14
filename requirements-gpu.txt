@@ -1,0 +1,8 @@
+sentence-transformers>=3.4
+transformers>=4.51
+accelerate
+torch
+pandas
+pyarrow
+numpy
+requests

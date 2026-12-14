@@ -1,0 +1,48 @@
+# techblog-rag 서비스 DB: PostgreSQL 17 + pgvector (D-010, `dev` 서버에서 직접 운영)
+# 이미지: 벤치(experiments/2026-11-29_vectordb_bench)와 같은 pgvector 0.8.0 / PG17 태그로 고정.
+# 포트: 기본은 127.0.0.1 에만 연다(0.0.0.0 금지). Tailscale 인터페이스에도 열려면 .env 에 TAILSCALE_IP 를 지정하고 아래 주석을 해제한다.
+#       Tailscale 이 꺼져 있으면 바인드가 실패해 컨테이너가 시작하지 않는다 -> restart: unless-stopped 가 다시 시도한다.
+# 데이터: /srv/data/postgres (NVMe LV 150G). 비밀번호는 같은 폴더 .env (chmod 600, 저장소에 넣지 않음).
+services:
+  db:
+    image: pgvector/pgvector:0.8.0-pg17
+    container_name: techblog-pg
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      PGDATA: /var/lib/postgresql/data/pgdata
+    volumes:
+      - /srv/data/postgres:/var/lib/postgresql/data
+      - ./schema.sql:/docker-entrypoint-initdb.d/10-schema.sql:ro
+    ports:
+      - "127.0.0.1:5432:5432"
+      # Tailscale 네트워크에서도 접속하려면 .env 에 TAILSCALE_IP 를 설정하고 아래 줄의 주석을 해제
+      # - "${TAILSCALE_IP}:5432:5432"
+    shm_size: 4gb          # 병렬 HNSW 빌드는 maintenance_work_mem 만큼 공유 메모리를 쓴다
+    # RAM 15GB 서버 기준: shared_buffers 약 25%, effective_cache_size 약 65%, HNSW 빌드용 maintenance_work_mem 2GB
+    command:
+      - postgres
+      - -c
+      - shared_buffers=4GB
+      - -c
+      - effective_cache_size=10GB
+      - -c
+      - maintenance_work_mem=2GB
+      - -c
+      - max_parallel_maintenance_workers=4
+      - -c
+      - work_mem=32MB
+      - -c
+      - random_page_cost=1.1
+      - -c
+      - wal_compression=on
+      - -c
+      - max_wal_size=4GB
+      - -c
+      - password_encryption=scram-sha-256
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s

@@ -1,0 +1,58 @@
+{
+ "low": {
+  "n": 6851,
+  "exact": 0.579,
+  "kappa": 0.334,
+  "weighted_kappa_quad": 0.528,
+  "confusion_rows_judge_cols_consensus": [
+   [
+    2506,
+    204,
+    20
+   ],
+   [
+    1357,
+    849,
+    179
+   ],
+   [
+    355,
+    771,
+    610
+   ]
+  ],
+  "by_status": {
+   "agreed": 0.695,
+   "converged": 0.46,
+   "unresolved": 0.363
+  }
+ },
+ "high": {
+  "n": 6851,
+  "exact": 0.605,
+  "kappa": 0.388,
+  "weighted_kappa_quad": 0.598,
+  "confusion_rows_judge_cols_consensus": [
+   [
+    2159,
+    519,
+    52
+   ],
+   [
+    881,
+    1142,
+    362
+   ],
+   [
+    166,
+    726,
+    844
+   ]
+  ],
+  "by_status": {
+   "agreed": 0.695,
+   "converged": 0.46,
+   "unresolved": 0.487
+  }
+ }
+}

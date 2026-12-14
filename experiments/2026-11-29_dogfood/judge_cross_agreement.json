@@ -1,0 +1,41 @@
+{
+ "prod": {
+  "n": 2518,
+  "top3_satisfies": [
+   0.714,
+   0.422
+  ],
+  "no_good_case": [
+   0.793,
+   0.455
+  ],
+  "grade_exact": 0.61,
+  "grade_kappa": 0.408,
+  "top3_fail_235B": 0.487,
+  "top3_fail_gptoss": 0.283,
+  "top3_fail_ensemble_both_must_agree": 0.528
+ },
+ "stack": {
+  "n": 2519,
+  "top3_satisfies": [
+   0.703,
+   0.393
+  ],
+  "no_good_case": [
+   0.798,
+   0.462
+  ],
+  "grade_exact": 0.602,
+  "grade_kappa": 0.397,
+  "top3_fail_235B": 0.477,
+  "top3_fail_gptoss": 0.272,
+  "top3_fail_ensemble_both_must_agree": 0.523
+ },
+ "ab_stack_minus_prod_gptoss_judge": {
+  "top3_diff": 0.0111,
+  "ci": [
+   -0.0068,
+   0.0278
+  ]
+ }
+}

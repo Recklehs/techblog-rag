@@ -1,0 +1,76 @@
+# Secrets & local environments
+.env
+deploy/db/.env
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+.DS_Store
+.claude/
+
+# Scraped third-party corpora, chunks, embeddings, and raw grading batches (copyright & size)
+data/
+logs/
+
+# Separate private deployment/agent repository
+gcp-agent/
+
+# Local runtime logs & host-specific verification outputs
+deploy/db/load.log
+deploy/db/verify_result.json
+
+# Docs targeting the separate private gcp-agent repo
+docs/decision-models.md
+docs/evaluation-coverage-2026-12-13.md
+
+# Ignore all raw experiment artifacts, prompts, vectors, logs, SSH/billing files by default
+experiments/*
+
+# Whitelist only clean aggregated evaluation reports and numeric CSV/JSON results
+!experiments/eval_process/
+experiments/eval_process/*
+!experiments/eval_process/agreement_v1.json
+!experiments/eval_process/agreement_v2_1.json
+!experiments/eval_process/agreement_v3.json
+!experiments/eval_process/agreement_v3r.json
+!experiments/eval_process/agreement_v3s.json
+!experiments/eval_process/agreement_v4.json
+!experiments/eval_process/agreement_v41.json
+
+!experiments/2026-11-28_chunk_grid/
+experiments/2026-11-28_chunk_grid/*
+!experiments/2026-11-28_chunk_grid/analysis.md
+!experiments/2026-11-28_chunk_grid/configs.csv
+!experiments/2026-11-28_chunk_grid/results_v3_consensus.csv
+!experiments/2026-11-28_chunk_grid/results_v3_consensus_high.csv
+!experiments/2026-11-28_chunk_grid/effects_v3_consensus.csv
+!experiments/2026-11-28_chunk_grid/effects_v3_consensus_high.csv
+!experiments/2026-11-28_chunk_grid/pairwise_v3_consensus.csv
+!experiments/2026-11-28_chunk_grid/pairwise_v3_consensus_high.csv
+
+!experiments/2026-11-29_reranker/
+experiments/2026-11-29_reranker/*
+!experiments/2026-11-29_reranker/v2/
+experiments/2026-11-29_reranker/v2/*
+!experiments/2026-11-29_reranker/v2/table_v3_2.md
+!experiments/2026-11-29_reranker/v2/results_v3_2_consensus.csv
+!experiments/2026-11-29_reranker/v2/results_v3_2_consensus_high.csv
+
+!experiments/2026-11-29_vectordb_bench/
+experiments/2026-11-29_vectordb_bench/*
+!experiments/2026-11-29_vectordb_bench/analysis.md
+!experiments/2026-11-29_vectordb_bench/results.json
+
+!experiments/2026-11-29_doc2query/
+experiments/2026-11-29_doc2query/*
+!experiments/2026-11-29_doc2query/results_v4_4_consensus.csv
+!experiments/2026-11-29_doc2query/results_v4_4_consensus_high.csv
+!experiments/2026-11-29_doc2query/results2_v4_4_consensus.csv
+!experiments/2026-11-29_doc2query/results2_v4_4_consensus_high.csv
+
+!experiments/2026-11-29_dogfood/
+experiments/2026-11-29_dogfood/*
+!experiments/2026-11-29_dogfood/analysis.md
+!experiments/2026-11-29_dogfood/analysis.json
+!experiments/2026-11-29_dogfood/judge_cross_agreement.json
+!experiments/2026-11-29_dogfood/judge_qrels_agreement.json

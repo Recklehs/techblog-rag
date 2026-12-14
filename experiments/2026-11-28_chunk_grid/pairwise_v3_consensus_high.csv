@@ -1,0 +1,10 @@
+a,b,diff,lo,hi,beyond_noise
+s256o0_nohdr,s512o0_nohdr,0.0247,0.0089,0.0405,True
+s256o0_nohdr,s512o64_nohdr,0.0224,0.0063,0.0388,True
+s256o0_nohdr,s512o0,0.0267,0.0097,0.0433,True
+s256o0_nohdr,s512o64,0.0385,0.0197,0.0579,True
+s256o0_nohdr,s256o0,0.018,0.0043,0.0319,True
+s256o0_nohdr,s256o32,0.0151,-0.005,0.0354,False
+s256o0_nohdr,struct512,0.0194,0.0003,0.0378,True
+s512o0_nohdr,s512o64,0.0138,-0.0003,0.0276,False
+s512o0_nohdr,s512o64_nohdr,-0.0023,-0.0144,0.0096,False

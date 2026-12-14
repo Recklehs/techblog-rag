@@ -1,0 +1,14 @@
+effect,pairs,n_pairs,ndcg10_diff,lo,hi,beyond_noise
+"overlap (on - off), fixed",s256o32-s256o0;s256o32_nohdr-s256o0_nohdr;s512o64-s512o0;s512o64_nohdr-s512o0_nohdr;s1024o128-s1024o0;s1024o128_nohdr-s1024o0_nohdr,6,0.0007,-0.009,0.0108,False
+"header (on - off), all",s512o64-s512o64_nohdr;s256o0-s256o0_nohdr;s256o32-s256o32_nohdr;s512o0-s512o0_nohdr;s1024o0-s1024o0_nohdr;s1024o128-s1024o128_nohdr;struct256-struct256_nohdr;struct512-struct512_nohdr;struct1024-struct1024_nohdr,9,-0.0005,-0.0084,0.0078,False
+"header (on - off), fixed",s512o64-s512o64_nohdr;s256o0-s256o0_nohdr;s256o32-s256o32_nohdr;s512o0-s512o0_nohdr;s1024o0-s1024o0_nohdr;s1024o128-s1024o128_nohdr;struct256-struct256_nohdr;struct512-struct512_nohdr;struct1024-struct1024_nohdr,9,-0.0005,-0.0084,0.0078,False
+"header (on - off), structure",struct256-struct256_nohdr;struct512-struct512_nohdr;struct1024-struct1024_nohdr,3,0.0066,-0.0049,0.0186,False
+split (structure - fixed o0),struct256-s256o0;struct256_nohdr-s256o0_nohdr;struct512-s512o0;struct512_nohdr-s512o0_nohdr;struct1024-s1024o0;struct1024_nohdr-s1024o0_nohdr,6,-0.0008,-0.0159,0.0144,False
+"size 256 - 512 (fixed o0, overlap, struct; hdr/nohdr)",s256o0-s512o0;s256o0_nohdr-s512o0_nohdr;s256o32-s512o64;s256o32_nohdr-s512o64_nohdr;struct256-struct512;struct256_nohdr-struct512_nohdr,6,0.0038,-0.0063,0.0136,False
+"size 1024 - 512 (fixed o0, overlap, struct; hdr/nohdr)",s1024o0-s512o0;s1024o0_nohdr-s512o0_nohdr;s1024o128-s512o64;s1024o128_nohdr-s512o64_nohdr;struct1024-struct512;struct1024_nohdr-struct512_nohdr,6,-0.008,-0.0166,0.0001,False
+split @size 256 (structure - fixed o0),struct256-s256o0;struct256_nohdr-s256o0_nohdr,2,-0.0127,-0.0284,0.0038,False
+"header @size 256 (on - off, fixed+structure)",s256o0-s256o0_nohdr;s256o32-s256o32_nohdr;struct256-struct256_nohdr,3,0.0011,-0.0113,0.0136,False
+split @size 512 (structure - fixed o0),struct512-s512o0;struct512_nohdr-s512o0_nohdr,2,0.0042,-0.0137,0.0224,False
+"header @size 512 (on - off, fixed+structure)",s512o0-s512o0_nohdr;s512o64-s512o64_nohdr;struct512-struct512_nohdr,3,-0.0013,-0.0113,0.009,False
+split @size 1024 (structure - fixed o0),struct1024-s1024o0;struct1024_nohdr-s1024o0_nohdr,2,0.006,-0.0161,0.0284,False
+"header @size 1024 (on - off, fixed+structure)",s1024o0-s1024o0_nohdr;s1024o128-s1024o128_nohdr;struct1024-struct1024_nohdr,3,-0.0012,-0.0104,0.008,False

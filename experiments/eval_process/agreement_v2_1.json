@@ -1,0 +1,34 @@
+{
+  "tag": "v2_1",
+  "n_pairs": 322,
+  "exact_agreement": 0.2143,
+  "cohen_kappa": -0.0432,
+  "quadratic_weighted_kappa": 0.2588,
+  "confusion_rows_claude_cols_gpt": [
+    [
+      38,
+      133,
+      37
+    ],
+    [
+      0,
+      24,
+      83
+    ],
+    [
+      0,
+      0,
+      7
+    ]
+  ],
+  "claude_grade_counts": [
+    208,
+    107,
+    7
+  ],
+  "gpt_grade_counts": [
+    38,
+    157,
+    127
+  ]
+}
