@@ -2,6 +2,8 @@
 
 한국어·영어 기술 블로그 검색(RAG) 파이프라인의 **수집·청킹·임베딩·리랭킹·벡터 DB 의사결정**과 **이중 LLM-as-a-Judge 블라인드 교차 채점 평가 프레임워크**를 기록한 저장소입니다.
 
+- **Part 2 (GCP 멀티에이전트 배포 & 동일 평가셋 비교)**: [Recklehs/techblog-rag-gcp-agent](https://github.com/Recklehs/techblog-rag-gcp-agent) — 본 저장소(Part 1)의 말뭉치 v2(9,384편)와 `qrels v4.4` 평가셋(116문항)을 그대로 사용해 GCP Cloud Run 4개 서비스 · Terraform · Vertex AI RAG Engine · Google ADK/MCP/A2A 기반 서빙 배포, A2A 근거 검증기(20문항 근거 일치율 `0.975 → 1.000`, 링크 오류율 `0.000`), 자체 RAG 기준선 대비 정량 비교를 구현한 저장소입니다.
+
 > **데이터 및 저작권 안내**: 본 저장소에는 제3자 기술 블로그 원문, 청크 텍스트, 임베딩 바이너리, 원시 프롬프트 로그(`data/`, 원시 `experiments/` 산출물)를 포함하지 않습니다. 재현 가능한 파이프라인 코드, 채점 기준·절차 문서, 의사결정 로그, 그리고 집계된 평가 수치(CSV/JSON)만 공개합니다.
 
 ---
